@@ -1,0 +1,271 @@
+<!-- index.html -->
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Chethan Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+
+    <header>
+        <nav>
+
+            <h2 class="logo">Chethan.</h2>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+    </header>
+
+
+    <!-- Hero Section -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>
+                Hi, I'm
+                <span>Deekshith Sai Chethan Kondala</span>
+            </h1>
+
+            <h3>B.Tech CSE Student | Web Developer</h3>
+
+            <p>
+                Passionate about Web Development,
+                DSA, and building interactive applications.
+            </p>
+
+            <div class="buttons">
+
+                <a href="#contact" class="btn">
+                    Contact Me
+                </a>
+
+                <a href="resume.pdf" download class="btn btn2">
+                    Download Resume
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About -->
+
+    <section class="about" id="about">
+
+        <h2>About Me</h2>
+
+        <div class="about-container">
+
+            <p>
+                I am a Computer Science student at SRM University AP
+                with strong interest in Web Development,
+                Problem Solving, and Data Structures.
+                I enjoy building responsive websites and
+                continuously improving my technical skills.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Skills -->
+
+    <section class="skills" id="skills">
+
+        <h2>Skills</h2>
+
+        <div class="skill-boxes">
+
+            <div class="card">
+                <h3>Programming</h3>
+                <p>C, C++, Python</p>
+            </div>
+
+            <div class="card">
+                <h3>Web Technologies</h3>
+                <p>HTML, CSS, JavaScript, React</p>
+            </div>
+
+            <div class="card">
+                <h3>Tools</h3>
+                <p>Git, GitHub, VS Code, MySQL</p>
+            </div>
+
+            <div class="card">
+                <h3>Core Skills</h3>
+                <p>DSA, OOP, Problem Solving</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Projects -->
+
+    <section class="projects" id="projects">
+
+        <h2>Projects</h2>
+
+        <div class="project-container">
+
+            <!-- Project 1 -->
+
+            <div class="project-card">
+
+                <h3>Student Record Management System</h3>
+
+                <button onclick="toggleDetails('p1')" class="btn">
+                    View Details
+                </button>
+
+                <div id="p1" class="project-details">
+
+                    <p>
+                        Developed a console-based system using C language
+                        to manage student records efficiently.
+                        Features include add, delete, search,
+                        and update operations.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Project 2 -->
+
+            <div class="project-card">
+
+                <h3>Singly Linked List Simulation</h3>
+
+                <button onclick="toggleDetails('p2')" class="btn">
+                    View Details
+                </button>
+
+                <div id="p2" class="project-details">
+
+                    <p>
+                        Built a C++ application demonstrating linked list
+                        operations like insertion, deletion,
+                        traversal, and pointer visualization.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Project 3 -->
+
+            <div class="project-card">
+
+                <h3>MoodMate Wellness App</h3>
+
+                <button onclick="toggleDetails('p3')" class="btn">
+                    View Details
+                </button>
+
+                <div id="p3" class="project-details">
+
+                    <p>
+                        Developed a responsive wellness web application
+                        suggesting relaxation activities based on mood.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Achievements -->
+
+    <section class="achievements">
+
+        <h2>Achievements</h2>
+
+        <div class="achievement-box">
+
+            <ul>
+                <li>Solved 180+ Problems on LeetCode</li>
+                <li>Hackathon Participant</li>
+                <li>ShadowFox Web Development Intern</li>
+            </ul>
+
+        </div>
+
+    </section>
+
+
+    <!-- Contact -->
+
+    <section class="contact" id="contact">
+
+        <h2>Contact Me</h2>
+
+        <div class="contact-box">
+
+            <p>Email: deekshithkondala3@gmail.com</p>
+
+            <p>Phone: +91-6300818842</p>
+
+            <div class="socials">
+
+                <a href="https://linkedin.com/in/deekshith-kondala" target="_blank">
+                    LinkedIn
+                </a>
+
+                <a href="https://github.com/chethan0211" target="_blank">
+                    GitHub
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>
+            © 2026 Chethan Portfolio | All Rights Reserved
+        </p>
+
+    </footer>
+
+
+    <!-- JS File -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
